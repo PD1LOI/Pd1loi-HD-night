@@ -27,7 +27,7 @@
     <panel name="WeerTemplate" />
     <panel name="KeyInfoTemplate" />
     <panel name="KeyMenuTemplate" />
-    <widget name="list" position="800,170" size="1000,600" scrollbarMode="showOnDemand" font="Regular;38" itemHeight="45" selectionPixmap="Pd1loi-HD-night/buttons/sel6.png" />
+    <widget name="list" position="800,170" size="1110,600" scrollbarMode="showOnDemand" font="Regular;38" itemHeight="45" selectionPixmap="Pd1loi-HD-night/buttons/sel6.png" />
     <widget name="plaatsn" position="800,104" size="375,70" valign="center" halign="left" zPosition="3" foregroundColor="orange1" font="Regular;40" transparent="1" />
   </screen>
   <screen name="lokaalTemp" position="fill" title="LokaalTemp" flags="wfNoBorder">
