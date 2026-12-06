@@ -1576,7 +1576,7 @@ MultiContentEntryText(pos = (120,9), size = (990,81), font=0, flags = RT_HALIGN_
     <panel position="1659,105" size="231,750">
       <panel name="RcPanel" />
     </panel>
-    <widget source="list" conditional="indicatorU0" render="Listbox" selectionPixmap="Pd1loi-HD-night/buttons/sel5.png" position="780,103" size="855,890" transparent="0" scrollbarMode="showOnDemand">
+    <widget source="list" conditional="indicatorU0" render="Listbox" selectionPixmap="Pd1loi-HD-night/buttons/sel5.png" position="780,103" size="855,900" transparent="0" scrollbarMode="showOnDemand">
       <convert type="TemplatedMultiContent">
 						{
 					"templates": {
